@@ -1,4 +1,4 @@
-package com.wellplan
+package com.saurabhcoded.wellplan
 
 import android.app.Application
 import com.facebook.react.PackageList
